@@ -1,0 +1,24 @@
+{
+  "name": "clinic-appointments",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Clinic appointment website built with React, Tailwind, Node.js, Express and PostgreSQL",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "setup": "npm run setup --workspace server",
+    "migrate": "npm run migrate --workspace server",
+    "seed": "npm run seed --workspace server",
+    "clear": "npm run clear --workspace server",
+    "dev": "node scripts/dev.js",
+    "build": "npm run build --workspace client",
+    "start": "npm start --workspace server",
+    "test": "npm test --workspace server"
+  }
+}
